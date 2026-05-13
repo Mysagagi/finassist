@@ -1,0 +1,18 @@
+can we add more functionality to classify
+  banking related stuff
+
+  beautify the response. Can we draw tables
+  the o/p does not display currency. Add Currency details
+
+
+how do we validate the result. The project report should contain that
+
+code cleanup
+   remove log messages
+  
+project report
+  explain pickle file format
+  explain what the app can do
+  
+
+record screen

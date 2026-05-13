@@ -1,0 +1,15 @@
+show top 5 stocks by free cash flow in the last fiscal year
+
+provide open and close prices for BEL for 5 years
+
+provide open and close  prices for ICICIBANK from Jan 1 2023 to Jan 5 2023
+
+negative ones:
+  show me the daily opening and closing prices for INFY for the last 90 days
+
+irrelavant ones
+provide me daily weather update for next 5 days
+
+
+exploratory query:
+
